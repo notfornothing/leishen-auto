@@ -2,8 +2,8 @@ name: Auto Pause Leishen
 
 on:
   schedule:
-    # 每天北京时间凌晨 5 点（UTC 21:00）
-    - cron: '0 21 * * *'
+    # 每天北京时间凌晨3:47 (UTC 19:47)
+    - cron: '47 19 * * *'
   # 也可以在 Actions 页面手动触发
   workflow_dispatch:
 
