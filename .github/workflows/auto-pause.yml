@@ -1,10 +1,8 @@
 name: Auto Pause Leishen
 
 on:
-  schedule:
-    # 每天北京时间凌晨3:47 (UTC 19:47)
-    - cron: '47 19 * * *'
-  # 也可以在 Actions 页面手动触发
+  # 定时已改到服务器上的 Docker（北京时间 03:45）。这里不再注册 schedule，
+  # 避免 GitHub 延迟投递之后再跑一次。需要时仍可在 Actions 页面手动触发。
   workflow_dispatch:
 
 jobs:
