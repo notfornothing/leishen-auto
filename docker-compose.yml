@@ -20,7 +20,7 @@ services:
     environment:
       # 定时模式：到点跑一次就接着等下一次。
       # 想改时间就改这行，写法是标准 5 段 cron：分 时 日 月 星期
-      RUN_CRON: "0 1 * * *"
+      RUN_CRON: "34 2 * * *"
 
       # cron 按本机时区算。容器默认 UTC，不设这个「凌晨 1 点」会变成北京时间早上 9 点。
       # 改成你的时区，例如 Asia/Shanghai / Asia/Tokyo / UTC
